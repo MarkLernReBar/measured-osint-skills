@@ -11,6 +11,15 @@ and what to report when you cannot finish.
   two-sample email-pattern rule, and the two-independent-keys domain-binding gate.
 - A runnable demo and a pytest suite using clean synthetic data — no real client records anywhere.
 
+```mermaid
+flowchart LR
+  A[Account Row: name, city, state, local phone] -->|phone-first + >=2 keys| D[Bound Domain]
+  D -->|>=2 colleague pairs| P[Learned Email Pattern]
+  D -->|published OSINT| E[published_exact + quote]
+  P -->|mailbox verifier| V[verified / catch_all / null]
+  G[web-retrieval-guards] -. blocks 200-CAPTCHA / shedding .-> A
+```
+
 ## Skill catalog
 
 | Skill | What it does | Measured result |
