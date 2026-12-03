@@ -20,6 +20,13 @@ flowchart LR
   G[web-retrieval-guards] -. blocks 200-CAPTCHA / shedding .-> A
 ```
 
+
+## Demo Video
+
+[![Watch measured-osint-skills demo](assets/demo-poster.png)](assets/demo.mp4)
+
+*[Watch the 18-second demo video (MP4)](assets/demo.mp4)*
+
 ## Skill catalog
 
 | Skill | What it does | Measured result |
