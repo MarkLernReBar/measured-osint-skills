@@ -25,7 +25,7 @@ flowchart LR
 
 [![Watch measured-osint-skills demo](assets/demo-poster.png)](assets/demo.mp4)
 
-*[Watch the 15-second interactive product demo (MP4)](assets/demo.mp4)*
+*[Watch the 16-second mechanics-to-value demo (MP4)](assets/demo.mp4)*
 
 ## Skill catalog
 
